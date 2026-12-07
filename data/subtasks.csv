@@ -1,0 +1,12 @@
+taskId,title,done,order
+4,Membuat desain UI.,true,0
+4,Membuat class diagram.,true,1
+4,Membuat class Java.,true,2
+4,Mengimplementasikan inheritance.,true,3
+4,Membuat GUI menggunakan Swing.,true,4
+4,Melakukan testing.,true,5
+4,Membuat dokumentasi.,true,6
+5,Rangkum modul 1-2.,true,0
+5,Rangkum modul 3-4.,false,1
+5,Tambahkan analisis dan kesimpulan.,false,2
+5,Rapikan format laporan.,false,3
